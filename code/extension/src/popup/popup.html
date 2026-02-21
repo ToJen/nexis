@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="popup">
+    <header>
+      <h1>Nexis</h1>
+      <p class="tagline">AI memory layer</p>
+    </header>
+
+    <section class="toggles">
+      <label class="toggle-row">
+        <input type="checkbox" id="memory-toggle" checked />
+        <span>Memory ON</span>
+      </label>
+      <label class="toggle-row">
+        <input type="checkbox" id="incognito-toggle" />
+        <span>Incognito (no learning)</span>
+      </label>
+    </section>
+
+    <section class="activity">
+      <h2>Recent</h2>
+      <div id="activity-feed" class="activity-feed"></div>
+    </section>
+
+    <section class="facts">
+      <h2>Memory Facts</h2>
+      <div id="facts-list" class="facts-list"></div>
+    </section>
+
+    <button id="refresh-btn" class="refresh-btn">Refresh</button>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>

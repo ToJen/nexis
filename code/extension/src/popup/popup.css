@@ -1,0 +1,73 @@
+* { box-sizing: border-box; }
+body { margin: 0; padding: 0; min-width: 320px; }
+.popup {
+  font-family: system-ui, -apple-system, sans-serif;
+  padding: 16px;
+  background: #0f0f1a;
+  color: #e2e8f0;
+  max-height: 480px;
+  overflow-y: auto;
+}
+header {
+  margin-bottom: 16px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #2d2d44;
+}
+h1 { margin: 0; font-size: 20px; color: #a5b4fc; }
+.tagline { margin: 4px 0 0; font-size: 12px; color: #94a3b8; }
+.toggles { margin-bottom: 16px; }
+.toggle-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 0;
+  cursor: pointer;
+}
+.toggle-row input { cursor: pointer; }
+section h2 {
+  font-size: 12px;
+  color: #94a3b8;
+  margin: 0 0 8px;
+  text-transform: uppercase;
+}
+.activity-feed, .facts-list {
+  max-height: 120px;
+  overflow-y: auto;
+  font-size: 13px;
+}
+.activity-item, .fact-item {
+  padding: 8px 10px;
+  background: #1a1a2e;
+  border-radius: 6px;
+  margin-bottom: 6px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 8px;
+}
+.fact-item .fact-text { flex: 1; }
+.fact-item .fact-meta { font-size: 11px; color: #64748b; }
+.fact-item .fact-actions { display: flex; gap: 4px; }
+.fact-item button {
+  padding: 4px 8px;
+  font-size: 11px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  background: #2d2d44;
+  color: #94a3b8;
+}
+.fact-item button:hover { background: #3d3d54; }
+.fact-item button.delete { color: #f87171; }
+.refresh-btn {
+  width: 100%;
+  margin-top: 12px;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  background: #6366f1;
+  color: white;
+  cursor: pointer;
+  font-size: 14px;
+}
+.refresh-btn:hover { background: #4f46e5; }

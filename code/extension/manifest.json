@@ -1,0 +1,39 @@
+{
+  "manifest_version": 3,
+  "name": "Nexis",
+  "version": "1.0.0",
+  "description": "Consumer-controlled AI memory layer that learns from your chats and carries preferences across ChatGPT, Claude, and Gemini",
+  "permissions": ["storage"],
+  "host_permissions": [
+    "https://chat.openai.com/*",
+    "https://chatgpt.com/*",
+    "https://claude.ai/*",
+    "https://gemini.google.com/*",
+    "https://chat.mistral.ai/*",
+    "https://chat.mistral.ai/chat",
+    "https://chat.mistral.ai/chat/*",
+    "http://localhost:3001/*"
+  ],
+  "action": {
+    "default_popup": "popup/popup.html",
+    "default_title": "Nexis"
+  },
+  "background": {
+    "service_worker": "background/background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://chat.openai.com/*",
+        "https://chatgpt.com/*",
+        "https://claude.ai/*",
+        "https://gemini.google.com/*",
+        "https://chat.mistral.ai/*",
+        "https://chat.mistral.ai/chat",
+        "https://chat.mistral.ai/chat/*"
+      ],
+      "js": ["content/content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
